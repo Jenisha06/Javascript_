@@ -1,0 +1,29 @@
+document.querySelector('h1');
+
+document.querySelectorAll('#title');   //id
+
+document.querySelectorAll('.heading');   //class
+
+document.querySelector('h1:first-child');
+
+document.querySelector('li:first-child').style.backgroundColor="red"
+
+const temp = document.querySelectorAll('li')
+//if i add .style can chnage anything nothing changes only indivdually we can change
+
+temp[1].style.color = "pink"; like this we can 
+
+//but if we want to do together we have to use for each
+
+
+temp.forEach(function (l) {
+    l.style.backgroundColor ='green'})
+
+
+    const temp = document.getElementsByClassName('h'); // cant use for each map looping nothing so convert to array
+
+    Array.from(temp);
+    //array is created
+
+    tempp.forEach(function (li){
+    li.style.color='orange'})  //now we can use for each 

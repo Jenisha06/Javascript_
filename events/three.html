@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Async Chai & Code with js</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+</body>
+<script>
+    let count=0;
+    setInterval(function(){
+      //  console.log(`${count++}`);
+    },1000);
+
+    //we can take third parameter
+    const sayDate = function(str){
+       console.log(`Current date is : ${new Date()} and message is: ${str}`);
+    }
+  //  const id =setInterval(sayDate , 2000 , 'Hello every 2 seconds');
+   //after every 2 seconds this function will be executed with parameter
+
+   //clearInterval(id);//to stop the interval
+ 
+let id;
+    document.getElementById('start').addEventListener('click',function(){
+        if(!id){
+   const id= setInterval(sayDate , 2000 , 'Hello every 2 seconds');}
+    });
+
+    document.getElementById('stop').addEventListener('click',function(){
+        clearInterval(id);
+        id=null;//reset id to null so that it can be started again
+    })
+
+
+
+</script>
+</html>

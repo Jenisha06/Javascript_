@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jenisha dsouza</title>
+</head>
+<body style="background-color: rgb(27, 30, 30); color: rgb(255, 255, 255);">
+    <ul class="first">
+        <li>javascript</li>
+    </ul>
+</body>
+<script>
+    function addLanguage(lang)
+    {
+const list = document.createElement('li');
+list.innerHTML=`${lang}`;
+document.querySelector('.first').appendChild(list);
+    }
+    addLanguage("css");
+    addLanguage("phyton")
+    addLanguage("c#")
+    addLanguage("c")
+
+//optimized
+function language(langName){
+const li =document.createElement('li');
+li.appendChild(document.createTextNode(langName))
+document.querySelector('.first').appendChild(li);
+
+}
+language("ruby");
+language("golang");
+
+//edit
+const secondlang =document.querySelector("li:nth-child(2)");
+const newli = document.createElement('li');
+newli.textContent ="Mojo";
+secondlang.replaceWith(newli) //replace pyhton with mojo
+//or simply
+//secondlang.innerText="mojo";
+
+//edit
+const firstlang = document.querySelector("li:first-child")
+const news = document.createElement('li');
+news.textContent="c++"
+firstlang.replaceWith(news)
+
+//remove
+const lastlang = document.querySelector("li:last-child");
+lastlang.remove(); //golang is rmeoved
+
+</script>
+</html>

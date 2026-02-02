@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+ const xhr= new XMLHttpRequest();
+ xhr.open('GET' , 'https://jsonplaceholder.typicode.com/posts/1');
+ xhr.onreadystatechange=function()
+ {
+   console.log(xhr.readyState); // 2 3 4 everytime the state changes console log the state
+   if(xhr.readyState===4){
+    console.log(this.responseText); // when the request is complete log the response 
+    const data = JSON.parse(this.responseText);  //convert the response text to json object before it was string couldt access its properties
+   console.log(data.id); //now can access its properties
+   console.log(data.title);
+   console.log(data.body);
+   }
+ }
+ 
+ xhr.send();
+</script>
+</html>

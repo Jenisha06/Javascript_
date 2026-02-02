@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>async</title>
+</head>
+<body>
+    <h1 id="heading">chai aur code</h1>
+    <button id="btn">click me</button>
+</body>
+<script>
+//settimeout
+setTimeout(function(){
+    console.log('2 seconds are over');
+},2000);//after 2 seconds this function will be executed
+
+setInterval(function(){
+   // console.log(`${new Date()}`);//current date and time
+},1000);//this will be executed every 1 second
+
+
+const changeHeading = function(){
+    document.getElementById('heading').innerText = 'heading changed';
+}
+ const changeme =setTimeout(changeHeading,3000);//after 3 seconds heading will be changed
+//clear timeout
+document.getElementById('btn').addEventListener('click',function(){
+    clearTimeout(changeme);//if button is clicked within 3 seconds heading will not be changed
+});
+</script>
+</html>

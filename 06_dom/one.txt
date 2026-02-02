@@ -1,0 +1,63 @@
+document.getElementById('title')  //wathever id u have given
+ 
+ output : <h1 id="title" class="heading">jenisha </h1>
+
+ document.getElementById('title').innerText 
+ dom learning on chai aur code
+
+ 
+document.getElementById('title').id
+'title'
+
+document.getElementById('title').class
+undefined
+
+document.getElementById('title').className
+'heading'
+or
+document.getElementById('title').getAttribute('id')
+'title'
+document.getElementById('title').getAttribut('class')
+'heading'
+
+document.getElementById('title').setAttribute('class', 'test')
+//to setAttribute
+
+
+
+const title =document.getElementById('title').innerText
+title ='jenisha'
+
+
+document.getElementById('title')
+title.style.backgroundColor='pink';
+title.style.padding ="70px"
+
+
+title.innerText
+'dom learning on chai aur code'
+
+title.innerHTML
+'dom learning on chai aur code'
+
+title.textContent
+'dom learning on chai aur code'
+
+Example
+Suppose you have:
+
+html
+<div id="demo">
+  Hello <span style="display:none">hidden</span> World!
+</div>
+document.getElementById("demo").textContent ->
+"Hello hidden World!"  
+(includes hidden text, ignores styling)
+
+document.getElementById("demo").innerHTML ->
+"Hello <span style="display:none">hidden</span> World!"  
+(returns the full markup)
+
+document.getElementById("demo").innerText ->
+"Hello World!"  
+(only visible text, respects CSS)

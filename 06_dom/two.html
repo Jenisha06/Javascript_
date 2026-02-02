@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="background-color: rgb(29, 28, 28); color: white">
+   
+    <div class="parent" >
+         <!--comment-->
+<div class="day">monday</div>
+<div class="day">tuesday</div>
+<div class="day">wednesday</div>
+<div class="day">thursday</div>
+<div class="day">friday</div>
+<div class="day">saturady</div>
+    </div>
+</body>
+<script>
+  const p =  document.querySelector('.parent')
+  //console.log(p);
+  //console.log(p.children)
+  //console.log(p.children[0].innerHTML)   //monday
+  
+  for(let i=0 ; i<p.children.length ; i++)
+  {
+   console.log(p.children[i].innerHTML) //monday tuesdaty ,,,,,,,
+ p.children[i].style.color="red"
+  }
+   p.firstElementChild.style.backgroundColor ="pink";
+   p.lastElementChild.style.backgroundColor ="yellow";
+
+   const dayOne = document.querySelector('.day');
+   console.log(dayOne);
+   console.log(dayOne.parentElement)
+console.log(dayOne.nextElementSibling)
+
+console.log("NODES :" , p.childNodes)
+
+</script>
+
+</html>
